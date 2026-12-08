@@ -27,8 +27,8 @@ buildPythonPackage rec {
 
     owner = "hamburger1984";
     repo = "zha-device-handlers";
-    rev = "5d6f00d5cd44b2cd0daf49d9c56885bf0a7ba561";
-    hash = "sha256-iszVHvzBRQi5x4QiMPIm4rrDi3YjBLsOqW0OeezNaHw=";
+    rev = "1d846af65a65cf8bd8c057bbd5d608afdfbf8f3c";
+    hash = "sha256-1+I6ifd2AqtHpIjbLXGw8fnLbfSEU0yx1UUgHAiQHho=";
   };
 
   postPatch = ''
